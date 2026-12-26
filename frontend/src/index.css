@@ -3,12 +3,7 @@
   margin: 0;
   padding: 0;
 }
-.city-box {
-  padding: 8px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  font-size: 14px;
-}
+
 body {
   font-family: Arial, sans-serif;
   background: #f8fafc;
@@ -27,8 +22,16 @@ body {
 .brand {
   font-size: 20px;
   font-weight: bold;
-  color: #2515d48f;
+  color: #2515d4;
 }
+
+.city-box {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
 .main {
   max-width: 1000px;
   margin: 24px auto;
@@ -37,7 +40,7 @@ body {
 
 .banner {
   background-color: #ffffff;
-  border: 1px solid #ddddddf9;
+  border: 1px solid #dddddd;
   border-radius: 8px;
   padding: 24px;
 }
@@ -51,6 +54,17 @@ body {
   color: #555555;
   font-size: 15px;
 }
+
+.search-box {
+  margin-top: 14px;
+  width: 100%;
+  max-width: 360px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
 .section-heading {
   margin-top: 24px;
   margin-bottom: 12px;
@@ -68,6 +82,7 @@ body {
   border: 1px solid #dddddd;
   border-radius: 8px;
   padding: 16px;
+  cursor: pointer;
 }
 
 .card h3 {
@@ -78,4 +93,31 @@ body {
 .card p {
   font-size: 14px;
   color: #555555;
+}
+
+.active-card {
+  border: 2px solid #1d4ed8;
+}
+
+.section-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 28px;
+  margin-bottom: 12px;
+}
+
+.show-all-btn {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.price {
+  font-weight: bold;
+  color: #0f172a;
+  margin-top: 8px;
 }
